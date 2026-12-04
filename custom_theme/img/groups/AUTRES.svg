@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <defs>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254">
+      <g transform="" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-35 560 560)">
+<g fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round"><path d="M870 500 c40 -40 80 40 120 0 s80 40 120 0 s80 40 120 0"/><path d="M870 600 c40 -40 80 40 120 0 s80 40 120 0 s80 40 120 0"/><path d="M350 410 L335 345"/><path d="M480 400 L480 330"/><path d="M610 400 L610 330"/><path d="M740 410 L755 345"/><path d="M350 690 L335 755"/><path d="M480 700 L480 770"/><path d="M610 700 L610 770"/><path d="M740 690 L755 755"/></g>
+<g fill="#000" stroke="#000" stroke-width="40"><rect x="250" y="400" width="620" height="300" rx="150"/></g><g fill="#fff"><rect x="250" y="400" width="620" height="300" rx="150"/></g>
+<rect x="290" y="440" width="540" height="220" rx="110" fill="none" stroke="#000" stroke-width="14"/>
+<path d="M380 560 c40 -60 80 60 120 0 s80 -60 120 0 s80 60 120 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/><g fill="#000"><circle cx="360" cy="480" r="14"/><circle cx="450" cy="470" r="14"/><circle cx="560" cy="490" r="14"/><circle cx="700" cy="470" r="14"/><circle cx="780" cy="520" r="14"/><circle cx="420" cy="630" r="14"/><circle cx="560" cy="640" r="14"/><circle cx="690" cy="630" r="14"/><circle cx="790" cy="610" r="14"/></g></g>
+<g fill="#fff"><circle cx="880" cy="1105" r="60"/><circle cx="1020" cy="1105" r="60"/><circle cx="1160" cy="1105" r="60"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="1254" height="1254" fill="#000" mask="url(#m)"/>
+</svg>

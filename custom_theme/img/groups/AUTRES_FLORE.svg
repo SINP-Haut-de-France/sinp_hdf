@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <defs>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254">
+      <g transform="" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(40,10) rotate(-35 560 560)">
+<!-- valve (frustule) -->
+<path d="M50 560 C215 410 390 375 560 375 C730 375 905 410 1070 560 C905 710 730 745 560 745 C390 745 215 710 50 560 Z" fill="#fff"/>
+<!-- stries transversales, aire axiale et aire centrale libres -->
+<path d="M170 330 L170 512 M170 608 L170 790 M250 330 L250 512 M250 608 L250 790 M330 330 L330 512 M330 608 L330 790 M410 330 L410 512 M410 608 L410 790 M490 330 L490 512 M490 608 L490 790 M650 330 L650 512 M650 608 L650 790 M730 330 L730 512 M730 608 L730 790 M810 330 L810 512 M810 608 L810 790 M890 330 L890 512 M890 608 L890 790" fill="none" stroke="#000" stroke-width="36" stroke-linecap="butt"/>
+<!-- raphé et nodule central -->
+<path d="M140 560 L505 560 M615 560 L980 560" fill="none" stroke="#000" stroke-width="26"/>
+<circle cx="560" cy="560" r="24" fill="#000"/>
+</g>
+<circle cx="880" cy="1105" r="105" fill="#000"/><circle cx="1020" cy="1105" r="105" fill="#000"/><circle cx="1160" cy="1105" r="105" fill="#000"/><circle cx="880" cy="1105" r="60" fill="#fff"/><circle cx="1020" cy="1105" r="60" fill="#fff"/><circle cx="1160" cy="1105" r="60" fill="#fff"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="1254" height="1254" fill="#000" mask="url(#m)"/>
+</svg>

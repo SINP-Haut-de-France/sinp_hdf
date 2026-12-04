@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <defs>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254">
+      <g transform="" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(40,10) scale(0.84)">
+      <g transform="translate(627,627) scale(1.08) translate(-627,-631)" stroke-linejoin="round" stroke-linecap="round">
+<g fill="none" stroke="#fff" stroke-width="40"><path d="M477.0 470.0 L347.0 430.0 L297.0 340.0"/><path d="M777.0 470.0 L907.0 430.0 L957.0 340.0"/><path d="M397.0 600.0 L257.0 620.0 L207.0 560.0"/><path d="M857.0 600.0 L997.0 620.0 L1047.0 560.0"/><path d="M397.0 780.0 L267.0 860.0 L237.0 960.0"/><path d="M857.0 780.0 L987.0 860.0 L1017.0 960.0"/></g>
+<g fill="none" stroke="#fff" stroke-width="24"><path d="M567 300 L507 230 L477 215"/><path d="M687 300 L747 230 L777 215"/></g>
+<g fill="#000" stroke="#000" stroke-width="44"><ellipse cx="627" cy="330" rx="105" ry="70"/><path d="M507.0 380.0C472.0 388.3 436.2 403.3 417.0 420.0C397.8 436.7 388.7 463.3 392.0 480.0C395.3 496.7 397.8 510.8 437.0 520.0C476.2 529.2 563.7 535.0 627.0 535.0C690.3 535.0 777.8 529.2 817.0 520.0C856.2 510.8 858.7 496.7 862.0 480.0C865.3 463.3 856.2 436.7 837.0 420.0C817.8 403.3 782.0 388.3 747.0 380.0C712.0 371.7 667.0 370.0 627.0 370.0C587.0 370.0 542.0 371.7 507.0 380.0Z"/><ellipse cx="627" cy="740" rx="330" ry="320"/></g>
+<g fill="#fff"><ellipse cx="627" cy="330" rx="105" ry="70"/><path d="M507.0 380.0C472.0 388.3 436.2 403.3 417.0 420.0C397.8 436.7 388.7 463.3 392.0 480.0C395.3 496.7 397.8 510.8 437.0 520.0C476.2 529.2 563.7 535.0 627.0 535.0C690.3 535.0 777.8 529.2 817.0 520.0C856.2 510.8 858.7 496.7 862.0 480.0C865.3 463.3 856.2 436.7 837.0 420.0C817.8 403.3 782.0 388.3 747.0 380.0C712.0 371.7 667.0 370.0 627.0 370.0C587.0 370.0 542.0 371.7 507.0 380.0Z"/><ellipse cx="627" cy="740" rx="330" ry="320"/></g>
+<!-- taches blanches du pronotum et des joues -->
+<g fill="#000"><ellipse cx="467" cy="465" rx="45" ry="38"/><ellipse cx="787" cy="465" rx="45" ry="38"/><circle cx="572" cy="335" r="20"/><circle cx="682" cy="335" r="20"/></g>
+<!-- suture des élytres et 7 points (en contour : la couleur claire de l'élytre est suggérée par l'anneau) -->
+<path d="M627 545 L627 1060" stroke="#000" stroke-width="22"/>
+<g fill="#000"><circle cx="627" cy="560" r="62"/><circle cx="457" cy="650" r="70"/><circle cx="797" cy="650" r="70"/><circle cx="427" cy="850" r="78"/><circle cx="827" cy="850" r="78"/><circle cx="537" cy="960" r="55"/><circle cx="717" cy="960" r="55"/></g>
+
+      </g>
+    </g><path d="M1040 900 L1040 1150 M915 1025 L1165 1025" fill="none" stroke="#000" stroke-width="168" stroke-linecap="round"/><path d="M1040 900 L1040 1150 M915 1025 L1165 1025" fill="none" stroke="#fff" stroke-width="78" stroke-linecap="round"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="1254" height="1254" fill="#000" mask="url(#m)"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <defs>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254">
+      <g transform="" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(40,0) scale(0.84)">
+      <g transform="translate(0,6)" stroke-linejoin="round" stroke-linecap="round">
+<g fill="#fff"><circle cx="627" cy="330" r="230"/><circle cx="397" cy="430" r="190"/><circle cx="857" cy="430" r="190"/><circle cx="317" cy="620" r="170"/><circle cx="937" cy="620" r="170"/><circle cx="487" cy="640" r="200"/><circle cx="767" cy="640" r="200"/><circle cx="627" cy="560" r="230"/><circle cx="507" cy="290" r="150"/><circle cx="747" cy="290" r="150"/></g>
+<g fill="none" stroke="#000" stroke-width="70" stroke-linecap="round"><path d="M627 880 L627 600 M627 760 L427 600 M627 720 L837 580 M527 680 L447 520 M737 650 L797 470"/></g>
+<path d="M572.0 700.0C552.8 733.3 570.3 846.7 567.0 900.0C563.7 953.3 567.0 985.0 552.0 1020.0C537.0 1055.0 474.5 1096.7 477.0 1110.0C479.5 1123.3 542.0 1105.0 567.0 1100.0C592.0 1095.0 607.0 1080.0 627.0 1080.0C647.0 1080.0 662.0 1095.0 687.0 1100.0C712.0 1105.0 774.5 1123.3 777.0 1110.0C779.5 1096.7 717.0 1055.0 702.0 1020.0C687.0 985.0 690.3 953.3 687.0 900.0C683.7 846.7 701.2 733.3 682.0 700.0C662.8 666.7 591.2 666.7 572.0 700.0Z" fill="#000" stroke="#000" stroke-width="40"/>
+<g fill="none" stroke="#fff" stroke-width="40" stroke-linecap="round"><path d="M627 880 L627 600 M627 760 L427 600 M627 720 L837 580 M527 680 L447 520 M737 650 L797 470"/></g>
+<path d="M572.0 700.0C552.8 733.3 570.3 846.7 567.0 900.0C563.7 953.3 567.0 985.0 552.0 1020.0C537.0 1055.0 474.5 1096.7 477.0 1110.0C479.5 1123.3 542.0 1105.0 567.0 1100.0C592.0 1095.0 607.0 1080.0 627.0 1080.0C647.0 1080.0 662.0 1095.0 687.0 1100.0C712.0 1105.0 774.5 1123.3 777.0 1110.0C779.5 1096.7 717.0 1055.0 702.0 1020.0C687.0 985.0 690.3 953.3 687.0 900.0C683.7 846.7 701.2 733.3 682.0 700.0C662.8 666.7 591.2 666.7 572.0 700.0Z" fill="#fff"/>
+<path d="M497 1135 L757 1135" stroke="#fff" stroke-width="0"/>
+
+      </g>
+    </g><path d="M1040 900 L1040 1150 M915 1025 L1165 1025" fill="none" stroke="#000" stroke-width="168" stroke-linecap="round"/><path d="M1040 900 L1040 1150 M915 1025 L1165 1025" fill="none" stroke="#fff" stroke-width="78" stroke-linecap="round"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="1254" height="1254" fill="#000" mask="url(#m)"/>
+</svg>

@@ -1,0 +1,214 @@
+<svg xmlns="http://w3.org" viewBox="0 0 520 1400">
+  <rect width="100%" height="100%" fill="#f8fafc" />
+  <text x="30" y="40" font-family="sans-serif" font-size="18" font-weight="bold" fill="#0f172a">Plaquette (42 icônes)</text>
+  <g transform="translate(30, 70)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/ALGUES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">ALGUES</text>
+  </g>
+  <g transform="translate(150, 70)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/AMPHIBIENS.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">AMPHIBIENS</text>
+  </g>
+  <g transform="translate(270, 70)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/ARACHNIDES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">ARACHNIDES</text>
+  </g>
+  <g transform="translate(390, 70)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/ARAIGNEES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">ARAIGNEES</text>
+  </g>
+  <g transform="translate(30, 190)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/ARTHROPODES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">ARTHROPODES</text>
+  </g>
+  <g transform="translate(150, 190)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/AUTRES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">AUTRES</text>
+  </g>
+  <g transform="translate(270, 190)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/AUTRES_ARACHNIDES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">AUTRES_ARACHNIDES</text>
+  </g>
+  <g transform="translate(390, 190)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/AUTRES_ARTHROPODES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">AUTRES_ARTHROPODES</text>
+  </g>
+  <g transform="translate(30, 310)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/AUTRES_INSECTES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">AUTRES_INSECTES</text>
+  </g>
+  <g transform="translate(150, 310)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/AUTRES_MALACOSTRACES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">AUTRES_MALACOSTRACES</text>
+  </g>
+  <g transform="translate(270, 310)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/AUTRES_MOLLUSQUES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">AUTRES_MOLLUSQUES</text>
+  </g>
+  <g transform="translate(390, 310)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/AUTRES_VERTEBRES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">AUTRES_VERTEBRES</text>
+  </g>
+  <g transform="translate(30, 430)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/BIVALVES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">BIVALVES</text>
+  </g>
+  <g transform="translate(150, 430)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/BRYOPHYTES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">BRYOPHYTES</text>
+  </g>
+  <g transform="translate(270, 430)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/CHAMPIGNONS.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">CHAMPIGNONS</text>
+  </g>
+  <g transform="translate(390, 430)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/CHIROPTERES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">CHIROPTERES</text>
+  </g>
+  <g transform="translate(30, 550)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/COLEOPTERES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">COLEOPTERES</text>
+  </g>
+  <g transform="translate(150, 550)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/DECAPODES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">DECAPODES</text>
+  </g>
+  <g transform="translate(270, 550)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/DIPTERES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">DIPTERES</text>
+  </g>
+  <g transform="translate(390, 550)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/FAUNE.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">FAUNE</text>
+  </g>
+  <g transform="translate(30, 670)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/FLORE.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">FLORE</text>
+  </g>
+  <g transform="translate(150, 670)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/FLORE_AUTRES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">FLORE_AUTRES</text>
+  </g>
+  <g transform="translate(270, 670)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/FONGE.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">FONGE</text>
+  </g>
+  <g transform="translate(390, 670)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/FONGE_HORS_LICHENS.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">FONGE_HORS_LICHENS</text>
+  </g>
+  <g transform="translate(30, 790)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/GASTEROPODES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">GASTEROPODES</text>
+  </g>
+  <g transform="translate(150, 790)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/HYMENOPTERES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">HYMENOPTERES</text>
+  </g>
+  <g transform="translate(270, 790)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/INSECTES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">INSECTES</text>
+  </g>
+  <g transform="translate(390, 790)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/LEPIDOPTERES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">LEPIDOPTERES</text>
+  </g>
+  <g transform="translate(30, 910)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/LICHENS.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">LICHENS</text>
+  </g>
+  <g transform="translate(150, 910)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/MALACOSTRACES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">MALACOSTRACES</text>
+  </g>
+  <g transform="translate(270, 910)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/MAMMIFERES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">MAMMIFERES</text>
+  </g>
+  <g transform="translate(390, 910)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/MAMMIFERES_CONTINENTAUX.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">MAMMIFERES_CONTINENTAUX</text>
+  </g>
+  <g transform="translate(30, 1030)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/MAMMIFERES_MARINS.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">MAMMIFERES_MARINS</text>
+  </g>
+  <g transform="translate(150, 1030)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/MAMMIFERES_NON_VOLANTS.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">MAMMIFERES_NON_VOLANTS</text>
+  </g>
+  <g transform="translate(270, 1030)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/MOLLUSQUES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">MOLLUSQUES</text>
+  </g>
+  <g transform="translate(390, 1030)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/ODONATES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">ODONATES</text>
+  </g>
+  <g transform="translate(30, 1150)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/OISEAUX.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">OISEAUX</text>
+  </g>
+  <g transform="translate(150, 1150)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/ORTHOPTERES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">ORTHOPTERES</text>
+  </g>
+  <g transform="translate(270, 1150)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/POISSONS.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">POISSONS</text>
+  </g>
+  <g transform="translate(390, 1150)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/REPTILES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">REPTILES</text>
+  </g>
+  <g transform="translate(30, 1270)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/TRACHEOPHYTES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">TRACHEOPHYTES</text>
+  </g>
+  <g transform="translate(150, 1270)">
+    <rect width="100" height="100" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+    <image href="groups/VERTEBRES.svg" x="26" y="18" width="48" height="48" />
+    <text x="50" y="85" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#64748b">VERTEBRES</text>
+  </g>
+</svg>

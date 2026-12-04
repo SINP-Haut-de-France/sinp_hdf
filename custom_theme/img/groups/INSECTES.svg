@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <defs>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254">
+      <g transform="translate(0,-10)" stroke-linejoin="round" stroke-linecap="round">
+<g fill="none" stroke="#fff" stroke-width="34"><path d="M520.0 440.0 L410.0 380.0 L360.0 270.0"/><path d="M600.0 440.0 L710.0 380.0 L760.0 270.0"/><path d="M520.0 500.0 L370.0 520.0 L290.0 450.0"/><path d="M600.0 500.0 L750.0 520.0 L830.0 450.0"/><path d="M520.0 560.0 L380.0 650.0 L290.0 800.0"/><path d="M600.0 560.0 L740.0 650.0 L830.0 800.0"/></g>
+<g fill="none" stroke="#fff" stroke-width="28"><path d="M515.0 240.0 L430.0 140.0 L310.0 110.0"/><path d="M605.0 240.0 L690.0 140.0 L810.0 110.0"/></g>
+<g fill="#000" stroke="#000" stroke-width="50"><ellipse cx="560" cy="285" rx="100" ry="88"/>
+<ellipse cx="560" cy="490" rx="60" ry="115"/>
+<ellipse cx="560" cy="655" rx="42" ry="40"/>
+<ellipse cx="560" cy="840" rx="150" ry="185"/></g>
+<g fill="#fff"><ellipse cx="560" cy="285" rx="100" ry="88"/>
+<ellipse cx="560" cy="490" rx="60" ry="115"/>
+<ellipse cx="560" cy="655" rx="42" ry="40"/>
+<ellipse cx="560" cy="840" rx="150" ry="185"/></g>
+<g fill="none" stroke="#000" stroke-width="16"><path d="M430 800 Q560 770 690 800"/><path d="M420 890 Q560 860 700 890"/></g>
+<g fill="none" stroke="#fff" stroke-width="78" stroke-linecap="round"><path d="M1040 900 L1040 1150 M915 1025 L1165 1025"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="1254" height="1254" fill="#000" mask="url(#m)"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <defs>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254">
+      <g transform="" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(30,0) scale(0.84)">
+<!-- pied ventru -->
+<path d="M540 600 C470 690 375 810 392 950 C410 1085 515 1125 627 1125 C739 1125 844 1085 862 950 C879 810 784 690 714 600 Z" fill="#fff"/>
+<!-- réseau du pied -->
+<path d="M560 690 Q627 720 694 690 M520 750 Q627 790 734 750 M490 815 Q627 860 764 815 M585 655 L560 760 M669 655 L694 760 M600 705 L590 840 M654 705 L664 840" fill="none" stroke="#000" stroke-width="16"/>
+<!-- chapeau en dôme, liseré le séparant du pied -->
+<path d="M200 600 C185 380 390 165 627 165 C864 165 1069 380 1054 600 C1040 650 214 650 200 600 Z" fill="#000" stroke="#000" stroke-width="44"/>
+<path d="M200 600 C185 380 390 165 627 165 C864 165 1069 380 1054 600 C1040 650 214 650 200 600 Z" fill="#fff"/>
+<!-- couche de tubes (pores) sous le chapeau -->
+<path d="M235 585 Q627 640 1019 585" fill="none" stroke="#000" stroke-width="18"/>
+<g fill="#000"><circle cx="380" cy="612" r="9"/><circle cx="470" cy="622" r="9"/><circle cx="784" cy="622" r="9"/><circle cx="874" cy="612" r="9"/></g>
+<!-- reflet du chapeau -->
+<path d="M380 360 Q470 250 600 225" fill="none" stroke="#000" stroke-width="22"/>
+</g>
+<circle cx="880" cy="1105" r="105" fill="#000"/><circle cx="1020" cy="1105" r="105" fill="#000"/><circle cx="1160" cy="1105" r="105" fill="#000"/><circle cx="880" cy="1105" r="60" fill="#fff"/><circle cx="1020" cy="1105" r="60" fill="#fff"/><circle cx="1160" cy="1105" r="60" fill="#fff"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="1254" height="1254" fill="#000" mask="url(#m)"/>
+</svg>

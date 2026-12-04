@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <defs>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254">
+      <g transform="translate(627,627) scale(1.14) translate(-627,-600)" stroke-linejoin="round" stroke-linecap="round">
+        <!-- oreillettes -->
+        <path d="M587 162 L392 162 Q365 162 369 190 L412 352 L607 252 Z" fill="#fff" stroke="#fff" stroke-width="24"/>
+        <path d="M587 162 L392 162 Q365 162 369 190 L412 352 L607 252 Z" fill="#fff" stroke="#fff" stroke-width="24" transform="translate(1254,0) scale(-1,1)"/>
+        <!-- liseré séparant valve et oreillettes -->
+        <path d="M627.0 240.0 Q452.5 309.0 328.2 425.1 A184.1 184.1 0 0 0 260.4 671.7 A184.1 184.1 0 0 0 344.2 875.5 A184.1 184.1 0 0 0 521.6 992.6 A184.1 184.1 0 0 0 732.4 992.6 A184.1 184.1 0 0 0 909.8 875.5 A184.1 184.1 0 0 0 993.6 671.7 A184.1 184.1 0 0 0 925.8 425.1 Q801.5 309.0 627.0 240.0 Z" fill="#000" stroke="#000" stroke-width="96"/>
+        <!-- valve -->
+        <path d="M627.0 240.0 Q452.5 309.0 328.2 425.1 A184.1 184.1 0 0 0 260.4 671.7 A184.1 184.1 0 0 0 344.2 875.5 A184.1 184.1 0 0 0 521.6 992.6 A184.1 184.1 0 0 0 732.4 992.6 A184.1 184.1 0 0 0 909.8 875.5 A184.1 184.1 0 0 0 993.6 671.7 A184.1 184.1 0 0 0 925.8 425.1 Q801.5 309.0 627.0 240.0 Z" fill="#fff" stroke="#fff" stroke-width="24"/>
+        <!-- sillons -->
+        <path d="M752.8 361.9 L950.7 616.4 M706.2 389.1 L882.7 810.9 M654.0 403.2 L723.1 923.2 M600.0 403.2 L530.9 923.2 M547.8 389.1 L371.3 810.9 M501.2 361.9 L303.3 616.4" fill="none" stroke="#000" stroke-width="36"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="1254" height="1254" fill="#000" mask="url(#m)"/>
+</svg>

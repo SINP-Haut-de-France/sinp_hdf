@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <defs>
+    <g id="half" fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+  <!-- patte antérieure -->
+  <path d="M470 560 L265 625 L262 455" fill="none" stroke-width="64"/>
+  <path d="M262 460 L197 375 M262 460 L242 345 M262 460 L307 355 M262 460 L167 445" fill="none" stroke-width="28"/>
+  <circle cx="197" cy="375" r="22"/><circle cx="242" cy="345" r="22"/><circle cx="307" cy="355" r="22"/><circle cx="167" cy="445" r="22"/>
+  <!-- patte postérieure : cuisse, jambe repliée, pied palmé -->
+  <path d="M500 850 L215 800" fill="none" stroke-width="108"/>
+  <path d="M215 800 C230 910 320 965 410 995" fill="none" stroke-width="78"/>
+  <path d="M410 990 L440 1030" fill="none" stroke-width="56"/>
+  <path d="M440 1030 L520 1120 L480 1140 L430 1146 L385 1138 L345 1112 Z" stroke-width="20"/>
+  <path d="M440 1030 L525 1118 M440 1030 L480 1145 M440 1030 L430 1152 M440 1030 L380 1140 M440 1030 L335 1108" fill="none" stroke-width="28"/>
+  <circle cx="525" cy="1118" r="22"/><circle cx="480" cy="1145" r="22"/><circle cx="430" cy="1152" r="22"/><circle cx="380" cy="1140" r="22"/><circle cx="335" cy="1108" r="22"/>
+</g>
+    <g id="body" transform="translate(627,0) scale(0.9,1) translate(-627,0)">
+  <path d="M627 200 C720 200 790 230 820 265 C900 270 915 370 860 405 C905 480 905 600 890 680 C870 820 760 905 627 910 C494 905 384 820 364 680 C349 600 349 480 394 405 C339 370 354 270 434 265 C464 230 534 200 627 200 Z"/>
+</g>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254">
+      <g transform="translate(0,-58)">
+        <use href="#half"/>
+        <use href="#half" transform="translate(1254,0) scale(-1,1)"/>
+        <g fill="#000" stroke="#000" stroke-width="72" stroke-linejoin="round"><use href="#body"/></g>
+        <g fill="#fff" stroke="#fff" stroke-width="6"><use href="#body"/></g>
+        <!-- pupilles -->
+        <g transform="translate(627,0) scale(0.9,1) translate(-627,0)"><circle cx="455" cy="320" r="24" fill="#000"/><circle cx="799" cy="320" r="24" fill="#000"/>
+        <!-- glandes parotoïdes -->
+        <path d="M505 430 C490 465 492 505 512 540 M749 430 C764 465 762 505 742 540" fill="none" stroke="#000" stroke-width="30" stroke-linecap="round"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="1254" height="1254" fill="#000" mask="url(#m)"/>
+</svg>

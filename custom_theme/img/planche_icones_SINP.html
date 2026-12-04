@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>SINP – Planche des icônes de groupes taxonomiques</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --bg:#fafaf8; --card:#fff; --line:#e3e3df; --ink:#1d1d1b; --muted:#6b6b66; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); }
+  header { position:sticky; top:0; z-index:2; background:var(--bg); border-bottom:1px solid var(--line); padding:14px 24px; display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; }
+  h1 { font-size:17px; margin:0; font-weight:600; }
+  .count { color:var(--muted); }
+  .tools { display:flex; gap:16px; align-items:center; margin-left:auto; flex-wrap:wrap; }
+  input[type=search] { padding:6px 10px; border:1px solid var(--line); border-radius:6px; font:inherit; width:200px; }
+  label { display:flex; gap:6px; align-items:center; color:var(--muted); cursor:pointer; }
+  main { padding:8px 24px 40px; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:28px 0 10px; font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(190px, 1fr)); gap:10px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px; display:flex; flex-direction:column; gap:10px; }
+  .card.missing { border-color:#d9534f; }
+  .card.missing .code::after { content:" — fichier introuvable"; color:#d9534f; font-weight:400; }
+  .icons { display:flex; align-items:flex-end; gap:16px; }
+  .slot { display:flex; flex-direction:column; align-items:center; gap:4px; }
+  .slot span { font-size:10px; color:var(--muted); }
+  .box { display:flex; align-items:center; justify-content:center; }
+  .s24 { width:24px; height:24px; }
+  .s48 { width:48px; height:48px; }
+  .s96 { width:96px; height:96px; }
+  body.outline .box { outline:1px dashed #c8c8c2; }
+  body.checker .box { background:repeating-conic-gradient(#eee 0 25%, #fff 0 50%) 0 0/8px 8px; }
+  body.no96 .slot96 { display:none; }
+  .box img { width:100%; height:100%; display:block; }
+  .label { font-weight:600; }
+  .code { font:11px ui-monospace, SFMono-Regular, Menlo, monospace; color:var(--muted); word-break:break-all; }
+  .child .label::before { content:"↳ "; color:var(--muted); }
+</style>
+</head>
+<body class="outline">
+<header>
+  <h1>SINP – Icônes des groupes taxonomiques</h1>
+  <span class="count" id="count"></span>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Filtrer (nom ou code)…">
+    <label><input type="checkbox" id="o" checked> Cadre</label>
+    <label><input type="checkbox" id="c"> Damier</label>
+    <label><input type="checkbox" id="b" checked> Aperçu 96 px</label>
+  </div>
+</header>
+<main id="main"></main>
+
+<script>
+// Dossier des SVG, relatif à cette page
+const DIR = "groups/";
+
+// [code_group, libellé, niveau d'indentation]
+const SECTIONS = [
+  ["Faune", [
+    ["FAUNE","Faune",0],
+    ["VERTEBRES","Vertébrés",1],
+    ["MAMMIFERES","Mammifères",2],
+    ["MAMMIFERES_CONTINENTAUX","Mammifères continentaux",3],
+    ["MAMMIFERES_NON_VOLANTS","Mammifères non volants",4],
+    ["CHIROPTERES","Chiroptères",4],
+    ["MAMMIFERES_MARINS","Mammifères marins",3],
+    ["OISEAUX","Oiseaux",2],
+    ["REPTILES","Reptiles",2],
+    ["AMPHIBIENS","Amphibiens",2],
+    ["POISSONS","Poissons",2],
+    ["AUTRES_VERTEBRES","Autres vertébrés",2],
+    ["ARTHROPODES","Arthropodes",1],
+    ["INSECTES","Insectes",2],
+    ["COLEOPTERES","Coléoptères",3],
+    ["LEPIDOPTERES","Lépidoptères",3],
+    ["DIPTERES","Diptères",3],
+    ["HYMENOPTERES","Hyménoptères",3],
+    ["ODONATES","Odonates",3],
+    ["ORTHOPTERES","Orthoptères",3],
+    ["AUTRES_INSECTES","Autres insectes",3],
+    ["ARACHNIDES","Arachnides",2],
+    ["ARAIGNEES","Araignées",3],
+    ["AUTRES_ARACHNIDES","Autres arachnides",3],
+    ["MALACOSTRACES","Malacostracés",2],
+    ["DECAPODES","Décapodes",3],
+    ["AUTRES_MALACOSTRACES","Autres malacostracés",3],
+    ["AUTRES_ARTHROPODES","Autres arthropodes",2],
+    ["MOLLUSQUES","Mollusques",1],
+    ["GASTEROPODES","Gastéropodes",2],
+    ["BIVALVES","Bivalves",2],
+    ["AUTRES_MOLLUSQUES","Autres mollusques",2],
+  ]],
+  ["Flore", [
+    ["FLORE","Flore",0],
+    ["TRACHEOPHYTES","Trachéophytes",1],
+    ["BRYOPHYTES","Bryophytes",1],
+    ["ALGUES","Algues",1],
+    ["FLORE_AUTRES","Autre flore",1],
+  ]],
+  ["Fonge", [
+    ["FONGE","Fonge",0],
+    ["LICHENS","Lichens",1],
+    ["FONGE_HORS_LICHENS","Fonge hors lichens",1],
+    ["CHAMPIGNONS","Champignons",1],
+  ]],
+  ["Autres", [
+    ["AUTRES","Autres",0],
+  ]],
+];
+
+const main = document.getElementById("main");
+let total = 0;
+for (const [title, items] of SECTIONS) {
+  const sec = document.createElement("section");
+  sec.innerHTML = `<h2>${title}</h2>`;
+  const grid = document.createElement("div");
+  grid.className = "grid";
+  for (const [code, label, lvl] of items) {
+    total++;
+    const src = DIR + code + ".svg";
+    const card = document.createElement("div");
+    card.className = "card" + (lvl ? " child" : "");
+    card.dataset.search = (code + " " + label).toLowerCase();
+    card.title = "Niveau " + lvl;
+    card.innerHTML = `
+      <div class="icons">
+        <div class="slot"><div class="box s24"><img src="${src}" alt="${label}"></div><span>24</span></div>
+        <div class="slot"><div class="box s48"><img src="${src}" alt=""></div><span>48</span></div>
+        <div class="slot slot96"><div class="box s96"><img src="${src}" alt=""></div><span>96</span></div>
+      </div>
+      <div><div class="label">${label}</div><div class="code">${code}.svg</div></div>`;
+    card.querySelector("img").addEventListener("error", () => card.classList.add("missing"));
+    grid.appendChild(card);
+  }
+  sec.appendChild(grid);
+  main.appendChild(sec);
+}
+document.getElementById("count").textContent = total + " icônes";
+
+document.getElementById("q").addEventListener("input", e => {
+  const v = e.target.value.trim().toLowerCase();
+  document.querySelectorAll(".card").forEach(c => c.style.display = c.dataset.search.includes(v) ? "" : "none");
+  document.querySelectorAll("section").forEach(s =>
+    s.style.display = [...s.querySelectorAll(".card")].some(c => c.style.display !== "none") ? "" : "none");
+});
+const toggle = (id, cls, invert) => {
+  const el = document.getElementById(id);
+  const apply = () => document.body.classList.toggle(cls, invert ? !el.checked : el.checked);
+  el.addEventListener("change", apply); apply();
+};
+toggle("o", "outline");
+toggle("c", "checker");
+toggle("b", "no96", true);
+</script>
+</body>
+</html>

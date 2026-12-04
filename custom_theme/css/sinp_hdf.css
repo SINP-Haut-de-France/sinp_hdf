@@ -1762,3 +1762,8 @@ h6,
 #legend.active #layers-container {
   display: block !important;
 }
+
+.mv-sr-group-icon {
+  min-width: 24px !important;
+  min-height: 24px !important;
+}

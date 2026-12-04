@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <defs>
+    <g id="wingL">
+      <path d="M600 520
+        C560 500 520 470 470 430
+        C420 390 370 340 322 300
+        C318 285 312 270 300 262 C296 276 298 290 304 304
+        C220 345 115 430 38 540
+        C105 570 155 650 172 770
+        C228 742 305 752 355 832
+        C410 800 480 798 540 828
+        L600 790 Z"/>
+      <path d="M598 770 C585 800 570 820 545 830 C580 868 610 905 627 955 L627 770 Z"/>
+    </g>
+    <g id="bonesL" stroke-linecap="round" fill="none">
+      <!-- doigts 4 et 5 + avant-bras -->
+      <path d="M318 330 C265 440 225 580 200 725"/>
+      <path d="M318 330 C322 480 338 640 352 780"/>
+    </g>
+    <g id="footL" stroke-linecap="round" fill="none">
+      <path d="M548 826 L534 860 M556 830 L550 866 M566 832 L568 866"/>
+    </g>
+    <g id="earL"><path d="M598 425 C575 395 555 350 545 295 C582 315 618 350 636 405 Z"/></g>
+    <g id="body">
+      <path d="M592 420 C570 395 552 360 548 318 C590 335 622 365 640 405 Z"/>
+      <path d="M662 420 C684 395 702 360 706 318 C664 335 632 365 614 405 Z"/>
+      <ellipse cx="627" cy="438" rx="64" ry="58"/>
+      <ellipse cx="627" cy="484" rx="36" ry="30"/>
+      <path d="M627 505 C700 505 712 580 708 650 C704 730 670 790 627 795 C584 790 550 730 546 650 C542 580 554 505 627 505 Z"/>
+    </g>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254">
+    <g transform="translate(0,22)">
+  <!-- ailes -->
+  <g fill="#fff" stroke="#fff" stroke-width="10" stroke-linejoin="round">
+    <use href="#wingL"/>
+    <use href="#wingL" transform="translate(1254,0) scale(-1,1)"/>
+  </g>
+  <g stroke="#fff" stroke-width="14"><use href="#footL"/><use href="#footL" transform="translate(1254,0) scale(-1,1)"/></g>
+  <!-- doigts (évidés) -->
+  <g stroke="#000" stroke-width="36">
+    <use href="#bonesL"/>
+    <use href="#bonesL" transform="translate(1254,0) scale(-1,1)"/>
+  </g>
+  <!-- liseré autour du corps -->
+  <g fill="#000" stroke="#000" stroke-width="40" stroke-linejoin="round"><use href="#body"/></g>
+  <g fill="#fff" stroke="#fff" stroke-width="10" stroke-linejoin="round"><use href="#body"/></g>
+
+</g>
+  </mask>
+</defs>
+<rect width="1254" height="1254" fill="#000" mask="url(#m)"/>
+</svg>

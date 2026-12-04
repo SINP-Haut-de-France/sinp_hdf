@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <defs>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254">
+      <g transform="translate(0,72)" stroke-linejoin="round" stroke-linecap="round">
+<g fill="none" stroke="#fff" stroke-width="50"><path d="M560.0 405.0 L370.0 255.0 L255.0 75.0"/><path d="M694.0 405.0 L884.0 255.0 L999.0 75.0"/><path d="M545.0 445.0 L280.0 350.0 L80.0 330.0"/><path d="M709.0 445.0 L974.0 350.0 L1174.0 330.0"/><path d="M545.0 495.0 L275.0 585.0 L85.0 700.0"/><path d="M709.0 495.0 L979.0 585.0 L1169.0 700.0"/><path d="M565.0 540.0 L380.0 700.0 L265.0 1030.0"/><path d="M689.0 540.0 L874.0 700.0 L989.0 1030.0"/></g>
+<g fill="none" stroke="#fff" stroke-width="28"><path d="M577 370 L532 300 L547 245"/><path d="M677 370 L722 300 L707 245"/></g>
+<g fill="#000" stroke="#000" stroke-width="44"><ellipse cx="627" cy="470" rx="118" ry="130"/><ellipse cx="627" cy="820" rx="180" ry="235"/><ellipse cx="599" cy="335" rx="26" ry="42"/><ellipse cx="655" cy="335" rx="26" ry="42"/></g>
+<g fill="#fff"><ellipse cx="599" cy="335" rx="26" ry="42"/><ellipse cx="655" cy="335" rx="26" ry="42"/><ellipse cx="627" cy="470" rx="118" ry="130"/><ellipse cx="627" cy="820" rx="180" ry="235"/></g>
+<g fill="#000"><circle cx="601" cy="395" r="15"/><circle cx="653" cy="395" r="15"/><circle cx="565" cy="410" r="11"/><circle cx="689" cy="410" r="11"/></g>
+<path d="M627 430 L627 540" stroke="#000" stroke-width="16"/>
+
+      </g>
+    </mask>
+  </defs>
+  <rect width="1254" height="1254" fill="#000" mask="url(#m)"/>
+</svg>
